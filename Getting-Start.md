@@ -15,7 +15,7 @@ $ sudo make install
 ```
 
 ## 2. Introduce configure file
-There are 3 important conception in zlog: category,format，rule
+There are 3 important conception in zlog: category,format,rule
 
 Category is designed for different input. In source code name of category variable is a charactor string. In program, get different category for log will distinguish them from each other.
 
