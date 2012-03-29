@@ -3,16 +3,16 @@ zlog is a clear-modeled pure c logging library. It is faster, safer and more pow
 
 1.Install
 
-Download HardySimpson-zlog-c7ae17b.zip https://github.com/HardySimpson/zlog/zipball/master
+Download [HardySimpson-zlog-c7ae17b.zip](https://github.com/HardySimpson/zlog/zipball/master)
 
-# uncompress, install 
+```# uncompress, install 
 $ unzip HardySimpson-zlog-c7ae17b.zip
 $ cd HardySimpson-zlog-c7ae17b/
 $ ./configure --enable-test # complie test program
 $ make
 $ make install
-# default install in /usr/local/, include libzlog.so和zlog.h
-
+# default install in /usr/local/, include libzlog.so and zlog.h
+```
 
 2.Introduce configure file. There are 3 important conception in zlog: category,format，rule
 
@@ -23,16 +23,17 @@ Format describes log pattern, like with or without time stamp, source file, sour
 Rule consists of category, level, output file(or other channel) and format. In brief, if category string in rule of configure file equals name of category variable in source, they match. Still there is complex match range of category. Rule decouples variable conditions. For example, log4j must specify a level for each logger(or inherit from father logger). That's not convenient when each grade of logger has its own level for output(child logger output at the level of debug, when father logger output at the level of error)
 
 Now write configure file. No matter what's the file name is or where it locates, zlog_init() will read file from agruments.
-$ cat /etc/zlog.conf
+```$ cat /etc/zlog.conf
 
 &simple                 "%m%n"
 my_cat.DEBUG            >stdout; simple
-
+```
 In configure file now, you can see, logs, whose category of "my_cat", >= debug level, will be output to standard output, with the format of simple(%m - usermessage %n - newline).If you want output to a file and control its size, write like this
-
+```
 my_cat.DEBUG            "/var/log/aa.log", 1M; simple
-
+```
 3.Using zlog API in C source file
+```
 $ vi test_hello.c
 
 #include <stdio.h> 
@@ -63,14 +64,14 @@ int main(int argc, char** argv)
 
 	return 0;
 } 
-
+```
 4.Complie, and run it!s
-
+```
 $ cc -c -o test_hello.o test_hello.c -I/usr/local/include
 $ cc -o test_hello test_hello.o -L/usr/local/lib -lzlog
 $ ./test_hello
 hello, zlog
-
+```
 5.Advance Using
 • syslog style configure file, easy for understand and use
 • log format Customization, like pattern layout in log4j
