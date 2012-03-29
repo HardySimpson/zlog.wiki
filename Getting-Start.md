@@ -91,7 +91,7 @@ hello, zlog
 
 ## 6. Links:
 
-[Download](github.com/HardySimpson/zlog/zipball/master)
+[Download](https://github.com/HardySimpson/zlog/raw/master/download/zlog-0.9.0.tar.gz)
 
 [Users Guide(PDF)](https://github.com/HardySimpson/zlog/raw/master/download/ZlogUsersGuide-EN-0.9rc1.pdf)
 
