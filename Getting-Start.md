@@ -1,7 +1,7 @@
 zlog is a clear-modeled pure c logging library. It is faster, safer and more powerful than log4c. So it can be widely used. 
 
 
-## 1.Install
+## 1. Install
 
 Download [HardySimpson-zlog-c7ae17b.zip](https://github.com/HardySimpson/zlog/zipball/master)
 
@@ -14,7 +14,7 @@ $ make install
 # default install in /usr/local/, include libzlog.so and zlog.h
 ```
 
-## 2.Introduce configure file. 
+## 2. Introduce configure file
 There are 3 important conception in zlog: category,format，rule
 
 Category is designed for different input. In source code name of category variable is a charactor string. In program, get different category for log will distinguish them from each other.
@@ -33,7 +33,7 @@ In configure file now, you can see, logs, whose category of "my_cat", >= debug l
 ```
 my_cat.DEBUG            "/var/log/aa.log", 1M; simple
 ```
-## 3.Using zlog API in C source file
+## 3. Using zlog API in C source file
 ```
 $ vi test_hello.c
 
@@ -66,14 +66,14 @@ int main(int argc, char** argv)
 	return 0;
 } 
 ```
-## 4.Complie, and run it!s
+## 4. Complie, and run it!
 ```
 $ cc -c -o test_hello.o test_hello.c -I/usr/local/include
 $ cc -o test_hello test_hello.o -L/usr/local/lib -lzlog
 $ ./test_hello
 hello, zlog
 ```
-## 5.Advance Using
+## 5. Advance Using
 * syslog style configure file, easy for understand and use
 * log format Customization, like pattern layout in log4j
 * range-category model, which is more flexible and more clear than hierarchy model of log4j
@@ -89,7 +89,7 @@ hello, zlog
 * Not depend on any other 3rd party library, just base on POSIX system.
 
 
-Links:
+## 6. Links:
 
 [Download](github.com/HardySimpson/zlog/zipball/master)
 
