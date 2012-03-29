@@ -69,7 +69,7 @@ int main(int argc, char** argv)
 ## 4. Complie, and run it!
 ```
 $ cc -c -o test_hello.o test_hello.c -I/usr/local/include
-$ cc -o test_hello test_hello.o -L/usr/local/lib -lzlog
+$ cc -o test_hello test_hello.o -L/usr/local/lib -lzlog -lpthread
 $ ./test_hello
 hello, zlog
 ```
