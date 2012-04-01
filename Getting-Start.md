@@ -3,7 +3,7 @@ zlog is a clear-modeled pure c logging library. It is faster, safer and more pow
 
 ## 1. Install
 
-Download [zlog-0.9.0.tar.gz](https://github.com/HardySimpson/zlog/raw/master/download/zlog-0.9.0.tar.gz)
+Download [zlog-0.9.0.tar.gz](https://github.com/downloads/HardySimpson/zlog/zlog-latest-stable.tar.gz)
 
 ```# uncompress, install 
 $ tar -zxvf zlog-0.9.0.tar.gz
@@ -91,11 +91,15 @@ hello, zlog
 
 ## 6. Links:
 
-[Download](https://github.com/HardySimpson/zlog/raw/master/download/zlog-0.9.0.tar.gz)
+[Download](https://github.com/downloads/HardySimpson/zlog/zlog-latest-stable.tar.gz)
 
-[Users Guide(PDF)](https://github.com/HardySimpson/zlog/raw/master/download/ZlogUsersGuide-EN-0.9rc1.pdf)
+[GettingStart]: in doc directory of zlog-0.9.0.tar.gz, GettingStart-CN.txt GettingStart-EN.txt
 
-[使用攻略(PDF)](https://github.com/HardySimpson/zlog/raw/master/download/ZlogUsersGuide-CN-0.9rc1.pdf)
+[UsersGuide:] in doc directory of zlog-0.9.0.tar.gz, UsersGuide-CN.pdf UsersGuide-EN.pdf
+
+[Homepage in English](http://hardysimpson.github.com/zlog)
+
+[Homepage in Chinese](http://www.oschina.net/p/zlog)
 
 [Author's Blog](http://my.oschina.net/HardySimpson/blog)
 
