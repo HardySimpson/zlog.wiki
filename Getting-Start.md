@@ -95,7 +95,7 @@ hello, zlog
 
 [GettingStart]: in doc directory of zlog-0.9.0.tar.gz, GettingStart-CN.txt GettingStart-EN.txt
 
-[UsersGuide:] in doc directory of zlog-0.9.0.tar.gz, UsersGuide-CN.pdf UsersGuide-EN.pdf
+[UsersGuide]: in doc directory of zlog-0.9.0.tar.gz, UsersGuide-CN.pdf UsersGuide-EN.pdf
 
 [Homepage in English](http://hardysimpson.github.com/zlog)
 
