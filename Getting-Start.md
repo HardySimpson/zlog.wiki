@@ -3,10 +3,10 @@ zlog is a clear-modeled pure c logging library. It is faster, safer and more pow
 
 ## 1. Install
 
-Download [zlog-0.9.0.tar.gz](https://github.com/downloads/HardySimpson/zlog/zlog-latest-stable.tar.gz)
+Download [zlog-latest-stable.tar.gz](https://github.com/downloads/HardySimpson/zlog/zlog-latest-stable.tar.gz)
 
 ```# uncompress, install 
-$ tar -zxvf zlog-0.9.0.tar.gz
+$ tar -zxvf zlog-latest-stable.tar.gz
 $ cd zlog-0.9.0/
 $ ./configure --enable-test # complie test program
 $ make
