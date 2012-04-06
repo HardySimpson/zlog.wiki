@@ -5,7 +5,8 @@ zlog is a clear-modeled pure c logging library. It is faster, safer and more pow
 
 Download [zlog-latest-stable.tar.gz](https://github.com/downloads/HardySimpson/zlog/zlog-latest-stable.tar.gz)
 
-```# uncompress, install 
+```
+# uncompress, install 
 $ tar -zxvf zlog-latest-stable.tar.gz
 $ cd zlog-0.9.0/
 $ ./configure --enable-test # complie test program
