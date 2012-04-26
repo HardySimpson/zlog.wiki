@@ -1,4 +1,4 @@
-Assume there is a log4j configure in your system like this:
+Assume there is a log4j configure file in your system like this:
 ```
 log4j.logger.aa=ERROR, A1
 
