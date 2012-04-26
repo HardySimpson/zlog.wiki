@@ -18,36 +18,36 @@ How can log4j do that job? Very hard, maybe need set threshold, maybe set aa.bb'
 
 How can zlog do that job? First, zlog allows each category could have multiple levels. For example
 ```
-aa.debug         “/var/log/aa.debug.log”
-aa.=notice       “/var/log/aa.notice.log”
+aa.debug         "/var/log/aa.debug.log"
+aa.=notice       "/var/log/aa.notice.log"
 ```
 Is that make you ease?
 
 Second, in zlog, all rules are independent, NO heritage. Range-category relationship is express as a underline in category string. For example:
 ```
 #rule 1
-aa_bb.DEBUG         “/var/log/aa_bb.log”
+aa_bb.DEBUG         "/var/log/aa_bb.log"
 
 #rule 2
-aa_cc.INFO          “/var/log/aa_cc.log”
+aa_cc.INFO          "/var/log/aa_cc.log"
 
 #rule 3
-aa_.ERROR           “/var/log/aa_error.log”
+aa_.ERROR           "/var/log/aa_error.log"
 
 #rule 4
-aa.*                “/var/log/aa.log”
+aa.*                "/var/log/aa.log"
 ```
 There is no heirship here, just 4 sperate rules. 
-If the name of category in source is “aa_bb”. The c source file is like this.
+If the name of category in source is "aa_bb". The c source file is like this.
 ```
 category_t ab;
 
-ab = zlog_get_category(“aa_bb”);
-ZLOG_DEBUG(ab, “ab's debug”);
-ZLOG_ERROR(ab, “ab's error”);
+ab = zlog_get_category("aa_bb");
+ZLOG_DEBUG(ab, "ab's debug");
+ZLOG_ERROR(ab, "ab's error");
 ```
 
-Then category string in rule 1 and rule 3, which are “aa_bb” and “aa_”, match the category variable in source file, whose name is “aa_bb”. These two rules determine that aa_bb's >=DEBUG log action in source will be output to aa_bb.log, and aa_bb's >=ERROR log action in source will be output to aa_error.log. ERROR log will be written in both files. But rule 4 doesn't match the category. It's category string is “aa”, which accurately matches the category variable whose name is“aa”.
+Then category string in rule 1 and rule 3, which are "aa_bb" and "aa_", match the category variable in source file, whose name is "aa_bb". These two rules determine that aa_bb's >=DEBUG log action in source will be output to aa_bb.log, and aa_bb's >=ERROR log action in source will be output to aa_error.log. ERROR log will be written in both files. But rule 4 doesn't match the category. It's category string is "aa", which accurately matches the category variable whose name is "aa".
 
 That is the range-category model. Rule and rule are sperate. Each source category variable has its rules, one rule may belong to different soure category variable. Rule-super-category-string(with '_') matches all source-sub-category-variable, so super-category-string range contains sub-cateogry-string range. At a result, user could select any range in configure file, matches big or small of categories for output, but not affect other rules' action.
 
