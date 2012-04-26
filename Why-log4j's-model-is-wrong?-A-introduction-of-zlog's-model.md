@@ -8,12 +8,17 @@ log4j.logger.aa.cc=INFO
 ```
 
 aa is a father logger. aa.bb and aa.cc is the child of aa.
+
 aa.bb inherits aa's level and appender, which are ERROR and A1.
+
 aa.cc inherits and overwrite aa's level. So aa.cc has the level of INFO and appender of A1.
 
 Two demand here.
+
 1st, If I want all aa's log output to a special file (and keep output of aa.bb and aa.cc not changed)? 
+
 2rd, If I change aa.bb's code, I want all aa.bb's log above DEBUG level direct to aa.bb.debug.log, and watches it carefully for a period. But at the same time, keep aa's ERROR log not changed to fit operating personnel's habbits.
+
 How can log4j do that job? Very hard, maybe need set threshold, maybe set aa.bb's additivity to false. That's really hard, because in log4j, each logger must have a level, maybe decide itself, or inherit from its parent. But in the end, there can be only one level for each logger, no more.
 
 How can zlog do that job? First, zlog allows each category could have multiple levels. For example
