@@ -28,9 +28,10 @@ Now write configure file. No matter what's the file name is or where it locates,
 
 ```
 $ cat /etc/zlog.conf
-
-&simple                 "%m%n"
-my_cat.DEBUG            >stdout; simple
+[formats]
+simple = "%m%n"
+[rules]
+my_cat.DEBUG    >stdout; simple
 ```
 In configure file now, you can see, logs, whose category of "my_cat", >= debug level, will be output to standard output, with the format of simple(%m - usermessage %n - newline).If you want output to a file and control its size, write like this
 
