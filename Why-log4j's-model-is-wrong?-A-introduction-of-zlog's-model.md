@@ -61,3 +61,5 @@ In fact, when zlog_get_category() is called, there is NO guarantee that the cate
 In zlog, multiple output is done by multiple rules, not by multiple appender as log4j does. One rule represents a programmer's intention of output for identified category with identified level. No need to assign constant level to each category. Category, level, Output can be combined free. That takes flexible.
 
 Here I should thank to designer of syslog. zlog just make a small step(string category, sub-category) behind syslog, but is far more flexible than log4j. Maybe log4j is written by java and the author are fascinated by inheritance, think it the answer to everything...
+
+btw, I just find nlog(a c# logging library) has the same model as zlog now.
